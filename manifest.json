@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Crunchyroll Theatre Mode",
+  "version": "1.0",
+  "description": "Adds a Theatre Mode button to the Crunchyroll video player.",
+  "content_scripts": [
+    {
+      "matches": ["*://www.crunchyroll.com/watch/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
